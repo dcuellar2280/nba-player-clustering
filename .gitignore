@@ -1,0 +1,8 @@
+# Exclude everything by default, then whitelist the files we want
+*
+!.gitignore
+!README.md
+!nba_data_per_game.csv
+!Cuellar, David - Final Coding Part.ipynb
+!Cuellar, David - Final Presentation.pdf
+!Cuellar, David - Final Technical Report.pdf
